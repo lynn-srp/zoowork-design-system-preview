@@ -1,14 +1,15 @@
 {
   "version": "3.0.0",
   "chatUiVersion": "1.0.0",
-  "sourceCommit": "186bbdf43e989134f70268d421a94779009ece5a",
+  "sourceCommit": "881db63c1c531918ba736699863fe97c5d99ecc4",
   "sourceRepository": "SerendipityOneInc/ZooWorkDesign",
-  "mainCommit": "d2c316c184e7b1a6ba2e48d05840d0ce11a2d7a6",
+  "baseMainCommit": "d2c316c184e7b1a6ba2e48d05840d0ce11a2d7a6",
   "site": "https://lynn-srp.github.io/zoowork-design-system-preview/",
   "basePath": "/zoowork-design-system-preview/",
   "deployment": {
     "kind": "preview-only",
-    "verifiedMainRunId": 46607563449,
+    "sourceBranch": "public/chat-catalog-polish-20261201",
+    "sourceReview": "pending",
     "npmPublication": "pending-maintainer"
   }
 }
