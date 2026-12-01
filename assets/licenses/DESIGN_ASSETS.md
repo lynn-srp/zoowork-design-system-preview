@@ -2,7 +2,7 @@
 
 The original design assets explicitly listed in `ASSET_MANIFEST.json` are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. The complete unmodified license is included in `LICENSE-CC-BY-4.0` and at <https://creativecommons.org/licenses/by/4.0/legalcode>.
 
-Attribution / 建议署名：**ZooWork Design System · Design by Lynn Zhuang**. Link to the [source catalog](https://lynn-srp.github.io/zoowork-design-system-preview/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), retain supplied notices and indicate changes. This attribution line does not assert a separate legal ownership entity.
+Attribution / 建议署名：**ZooWork Design System · Design by Lynn Zhuang**. Link to the [source catalog](https://serendipityoneinc.github.io/ZooWorkDesign/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), retain supplied notices and indicate changes. This attribution line does not assert a separate legal ownership entity.
 
 The source paths in the manifest are relative to the repository. `packagePath` identifies the corresponding file inside the design-system npm package; `previewPath` identifies a preview-only file. A hash records the reviewed content. The grant covers these listed original assets, including permitted adaptations; it does not automatically license future unclassified files.
 

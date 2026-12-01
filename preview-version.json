@@ -1,38 +1,14 @@
 {
-  "version": "3.0.61",
-  "chatUiVersion": "0.1.0-alpha.62",
-  "sourceCommit": "4841f83bb721d8913fc5e4dea78307c85f4d69de",
+  "version": "3.0.0",
+  "chatUiVersion": "1.0.0",
+  "sourceCommit": "186bbdf43e989134f70268d421a94779009ece5a",
+  "sourceRepository": "SerendipityOneInc/ZooWorkDesign",
+  "mainCommit": "d2c316c184e7b1a6ba2e48d05840d0ce11a2d7a6",
   "site": "https://lynn-srp.github.io/zoowork-design-system-preview/",
   "basePath": "/zoowork-design-system-preview/",
-  "delivery": {
-    "event": "push",
-    "pullRequest": null,
-    "runId": 46600460289,
-    "runNumber": 61,
-    "runAttempt": 1,
-    "headCommit": "4841f83bb721d8913fc5e4dea78307c85f4d69de",
-    "sourceCommit": "4841f83bb721d8913fc5e4dea78307c85f4d69de",
-    "baseVersions": {
-      "design": "3.0.0",
-      "chat": "0.1.0-alpha.1"
-    },
-    "versions": {
-      "design": "3.0.61",
-      "chat": "0.1.0-alpha.62",
-      "designTag": "latest",
-      "chatTag": "next"
-    }
-  },
-  "packages": [
-    {
-      "name": "@zooclaw/design-system",
-      "version": "3.0.61",
-      "tag": "latest"
-    },
-    {
-      "name": "@zooclaw/chat-ui",
-      "version": "0.1.0-alpha.62",
-      "tag": "next"
-    }
-  ]
+  "deployment": {
+    "kind": "preview-only",
+    "verifiedMainRunId": 46607563449,
+    "npmPublication": "pending-maintainer"
+  }
 }
